@@ -125,7 +125,7 @@ export default function Page() {
                   </div>
                   <div className="flex-1">
                     <h1 className="text-xl md:text-3xl font-bold text-gray-900 leading-tight">
-                      Livro de Regras WinterJam 2025
+                      Livro de Regras WinterJam 2027
                     </h1>
                     <p className="text-xs md:text-sm text-gray-600 mt-1">
                       Regras oficiais e diretrizes para participantes
@@ -157,27 +157,28 @@ export default function Page() {
             </h2>
             <div className="space-y-4 text-gray-800">
               <p className="text-gray-700 mb-4">
-                Todos os participantes da Game Jam devem aderir ao seguinte código de conduta para garantir um ambiente inclusivo, seguro e respeitoso:
+                Todos os participantes da Game Jam devem aderir ao seguinte código de conduta para garantir um ambiente inclusivo, seguro e respeitoso, tanto presencialmente como online:
               </p>
               
               <ol className="list-decimal list-inside space-y-2 text-gray-700 ml-4">
-                <li><strong>Respeito Mútuo:</strong> Trate todos com respeito, independentemente de origem, género, orientação sexual, etnia, religião ou habilidade. Qualquer forma de assédio ou discriminação não será tolerada.</li>
-                <li><strong>Assédio:</strong> Não serão aceites comportamentos intimidatórios, perseguição, insultos ou qualquer tipo de assédio, seja pessoalmente, online ou através de outros meios.</li>
+                <li><strong>Respeito Mútuo:</strong> Trate todos com respeito, independentemente da sua origem, género, orientação sexual, etnia, religião ou capacidade. Qualquer forma de assédio ou discriminação não será tolerada.</li>
+                <li><strong>Assédio:</strong> Não são aceites comportamentos intimidatórios, perseguição, insultos ou qualquer tipo de assédio, seja pessoalmente, online ou através de outros meios.</li>
                 <li><strong>Colaboração:</strong> A Game Jam promove a colaboração entre os participantes. A competição saudável é incentivada, mas é igualmente importante fomentar o espírito de comunidade.</li>
-                <li><strong>Segurança:</strong> Em caso de qualquer situação desconfortável ou insegura, comunique-se imediatamente com a organização.</li>
-                <li><strong>Respeito aos Outros:</strong> Respeite os outros participantes e organizadores do evento.</li>
+                <li><strong>Segurança:</strong> Em caso de qualquer situação desconfortável ou insegura, comunique-se imediatamente com a organização, presencialmente ou por mensagem privada a um moderador no Discord.</li>
+                <li><strong>Respeito aos Outros:</strong> Respeite os outros participantes, mentores, júri e organizadores do evento.</li>
                 <li><strong>Conduta Educada:</strong> Mantenha uma conduta educada durante o evento.</li>
-                <li><strong>Experiência dos Outros:</strong> Não interfira negativamente na experiência de outros participantes.</li>
+                <li><strong>Experiência dos Outros:</strong> Não interfira negativamente na experiência de outros participantes, incluindo o descanso de quem está na sala de dormir.</li>
                 <li><strong>Preservação de Materiais:</strong> Não danifique os materiais utilizados no evento.</li>
                 <li><strong>Horário e Cronograma:</strong> Siga o horário e cronograma do evento.</li>
                 <li><strong>Limpeza e Organização:</strong> Mantenha os locais limpos e organizados.</li>
+                <li><strong>Discord:</strong> Não faça spam nem partilhe conteúdo ofensivo. Os moderadores podem apagar mensagens e silenciar ou remover utilizadores.</li>
                 <li><strong>Itens proibidos:</strong> É estritamente proibido trazer, consumir ou expor durante o evento qualquer tipo de bebida alcoólica ou substâncias ilegais.</li>
                 <li><strong>Equipamento/Utensílios:</strong> A responsabilidade pelo equipamento utilizado (ex.: monitor, rato, computador, mesas digitais, extensões, prato, talheres, micro-ondas, etc.), sejam estes da organização, propriedade do IPMAIA ou propriedade do participante, é da inteira responsabilidade do próprio utilizador. A organização não se responsabiliza por quaisquer danos ou perdas de equipamento. Caso algum material pertencente à organização ou ao IPMAIA seja danificado, poderá ser solicitada ao utilizador uma compensação pelos danos causados.</li>
               </ol>
 
               <div className="bg-red-50 border-l-4 border-red-500 p-4 mt-4">
                 <p className="font-semibold text-red-800">
-                  ⚠️ Violações do código de conduta podem resultar em desqualificação imediata do evento sem reembolso ou prémios.
+                  ⚠️ O incumprimento deste código de conduta pode levar a um aviso, à saída do espaço ou do servidor de Discord, ou à desqualificação da equipa, por decisão da organização.
                 </p>
               </div>
             </div>
@@ -198,7 +199,7 @@ export default function Page() {
                 <li>Colaborar em iniciativas de natureza científica, cultural e desportiva, ou outras, que possam contribuir simultaneamente para a sua realização pessoal e prestígio da Maiêutica/IES.</li>
                 <li>Respeitar e fazer-se respeitar no relacionamento com toda a comunidade académica.</li>
                 <li>Proceder ao imediato pagamento de todo o prejuízo causado na instituição e nunca usar, colaborar no uso, ou incentivar a utilização do nome da Maiêutica/IES em qualquer atividade económica, sem que, para tanto, esteja expressamente autorizado pelo Conselho de Administração da Maiêutica - Cooperativa de Ensino Superior, C.R.L.</li>
-                <li>Proteger a sua saúde, assim como a da Comunidade Escolar, não se permitindo fazer uso de qualquer substância proibida por lei, ou o consumo de qualquer tipo de bebidas alcoólicas. Os mesmos serão confiscados se usados ou expostos durante o evento.</li>
+                <li>Proteger a sua saúde, assim como a da Comunidade Escolar, não se permitindo fazer uso de qualquer substância proibida por lei, ou o consumo excessivo de bebidas alcoólicas.</li>
                 <li>Abster-se de, pessoalmente ou em grupo, praticar atividades que sejam, por força da lei, de estatuto ou de regulamento, da exclusiva competência da Maiêutica, das IES ou das Associações de Estudantes.</li>
                 <li>Abster-se de captar, de forma não autorizada, imagens e som durante os momentos letivos e avaliativos.</li>
                 <li>Cumprir as normas e procedimentos estabelecidos, não se fazendo acompanhar, em qualquer atividade de avaliação, por meios de armazenamento de informação (escrita, gravada ou análoga), salvo se tais meios tiverem sido expressamente autorizados pelo professor, nem, durante as avaliações, comunicar ou tentar comunicar com outros colegas em avaliação ou terceiros.</li>
@@ -217,9 +218,9 @@ export default function Page() {
                 A Game Jam promove a inclusão e acessibilidade para todos os participantes:
               </p>
               <ol className="list-decimal list-inside space-y-2 text-gray-700 ml-4">
-                <li><strong>Ambiente Acessível:</strong> A organização compromete-se a criar um ambiente acessível, incluindo para participantes com necessidades especiais.</li>
-                <li><strong>Diversidade de Participantes:</strong> Encorajamos a participação de indivíduos de todas as esferas, promovendo diversidade de ideias e habilidades.</li>
-                <li><strong>Conteúdos Inapropriados:</strong> Jogos com conteúdo ofensivo, discriminatório, sexualmente explícito, de violência extrema, que promova atividades ilegais ou que tenha como objetivo humilhar indivíduos ou grupos serão desqualificados, ficando a decisão final a cargo da organização.</li>
+                <li><strong>Ambiente Acessível:</strong> A organização compromete-se a criar um ambiente acessível, incluindo para participantes com necessidades especiais. Estas necessidades devem ser indicadas no formulário de inscrição.</li>
+                <li><strong>Diversidade de Participantes:</strong> Encorajamos a participação de indivíduos de todas as esferas, promovendo diversidade de ideias e capacidades.</li>
+                <li><strong>Conteúdos Inapropriados:</strong> Jogos com conteúdo ofensivo, discriminatório ou inapropriado serão desqualificados.</li>
               </ol>
             </div>
           </section>
@@ -235,8 +236,9 @@ export default function Page() {
               <div>
                 <h3 className="text-xl font-semibold text-gray-900 mb-3">Regras da Jam</h3>
                 <ol className="list-decimal list-inside space-y-2 ml-4 text-gray-700">
-                  <li><strong>Duração:</strong> O jogo deve ser criado do zero durante as 45 horas da game jam.</li>
-                  <li><strong>Participação em Equipa:</strong> Equipas de 2 até 4 pessoas.</li>
+                  <li><strong>Duração:</strong> A criação do jogo deve ocorrer em 45 horas (de sexta-feira, 8 de janeiro, às 18 h, até domingo, 10 de janeiro de 2027, às 15 h).</li>
+                  <li><strong>Participação em Equipa:</strong> Equipas de 2 até 4 pessoas. São permitidas equipas com elementos presenciais e online.</li>
+                  <li><strong>Tema:</strong> O tema é revelado na abertura e o jogo deve relacionar-se com ele.</li>
                 </ol>
               </div>
 
@@ -244,8 +246,8 @@ export default function Page() {
               <div>
                 <h3 className="text-xl font-semibold text-gray-900 mb-3">Ferramentas e Ativos</h3>
                 <ol className="list-decimal list-inside space-y-2 ml-4 text-gray-700">
-                  <li><strong>Ferramentas:</strong> Pode usar qualquer ferramenta, motor, biblioteca ou código-base pré-existente.</li>
-                  <li><strong>Ativos de Terceiros:</strong> São permitidos ativos de arte, música ou áudio, pagos ou gratuitos, desde que a criação do jogo em si como mecânicas, código e estrutura seja desenvolvida dentro do período da competição. A quantidade de ativos pagos influenciará a pontuação final.</li>
+                  <li><strong>Ferramentas:</strong> Pode usar qualquer ferramenta, motor, biblioteca ou código-base genérico pré-existente.</li>
+                  <li><strong>Ativos de Terceiros:</strong> São permitidos ativos de arte, música ou áudio, pagos ou gratuitos, desde que indicados nos créditos do jogo. A quantidade de ativos pagos influenciará a pontuação final.</li>
                   <li><strong>Direitos:</strong> Utilize apenas ativos sobre os quais detém direitos legais (domínio público, licenciados ou criados por si).</li>
                 </ol>
               </div>
@@ -254,9 +256,9 @@ export default function Page() {
               <div>
                 <h3 className="text-xl font-semibold text-gray-900 mb-3">Regras da Competição</h3>
                 <ol className="list-decimal list-inside space-y-2 ml-4 text-gray-700">
-                  <li><strong>Duração:</strong> O jogo deve ser criado do zero em 45 horas.</li>
-                  <li><strong>Ficheiros:</strong> É obrigatório entregar uma Build ou executável do jogo, criado pela equipa durante a GameJam.</li>
-                  <li><strong>Código Fonte:</strong> A entrega do código fonte do projeto é opcional.</li>
+                  <li><strong>Duração:</strong> O jogo deve ser criado do zero durante as 45 horas. Não é permitido trazer um jogo já começado.</li>
+                  <li><strong>Ficheiros:</strong> A submissão deve incluir uma build jogável do jogo.</li>
+                  <li><strong>Código Fonte:</strong> O código fonte ou os ficheiros do projeto devem ser incluídos com o jogo.</li>
                 </ol>
               </div>
 
@@ -266,7 +268,7 @@ export default function Page() {
                 <ol className="list-decimal list-inside space-y-2 ml-4 text-gray-700">
                   <li>Partilhar o código fonte contribui para a aprendizagem da comunidade.</li>
                   <li>Para ferramentas sem &apos;código&apos; (como GameMaker), o ficheiro do projeto e o &apos;código fonte&apos;.</li>
-                  <li>Certifique-se de que todas as dependências estão incluídas.</li>
+                  <li>Certifique-se de que todas as bibliotecas ou ferramentas de terceiros utilizadas estão acessíveis publicamente.</li>
                 </ol>
               </div>
             </div>
@@ -283,7 +285,7 @@ export default function Page() {
               <div>
                 <h3 className="text-xl font-semibold text-gray-900 mb-3">Submissão</h3>
                 <ol className="list-decimal list-inside space-y-2 ml-4 text-gray-700">
-                  <li>Os projetos devem ser submetidos ao Itch.io após o término das 45 horas e o link partilhado no <a href="https://discord.gg/X97GAg7F6E" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-800 underline">Discord</a>.</li>
+                  <li>Os projetos devem ser submetidos na página da jam no Itch.io até domingo às 15 h e o link partilhado no <a href="https://discord.gg/X97GAg7F6E" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-800 underline">Discord</a>. A submissão inclui uma build jogável, o código fonte ou os ficheiros do projeto e os créditos dos ativos de terceiros.</li>
                 </ol>
               </div>
 
@@ -291,7 +293,7 @@ export default function Page() {
               <div>
                 <h3 className="text-xl font-semibold text-gray-900 mb-3">Correções de Erros</h3>
                 <ol className="list-decimal list-inside space-y-2 ml-4 text-gray-700">
-                  <li>Não são permitidas correções de erros ou adição de Features após a submissão.</li>
+                  <li>Não são permitidas correções de erros ou adição de funcionalidades após a submissão.</li>
                 </ol>
               </div>
 
@@ -303,11 +305,48 @@ export default function Page() {
                 </ol>
               </div>
 
+              {/* Imagem e Dados Pessoais */}
+              <div>
+                <h3 className="text-xl font-semibold text-gray-900 mb-3">Imagem e Dados Pessoais</h3>
+                <ol className="list-decimal list-inside space-y-2 ml-4 text-gray-700">
+                  <li>O evento é fotografado e filmado para divulgação. Na inscrição, cada equipa indica se autoriza o uso da sua imagem.</li>
+                  <li>Os dados da inscrição são usados apenas para a organização do evento e não são partilhados com terceiros.</li>
+                </ol>
+              </div>
+
               {/* Entrada Livre */}
               <div>
                 <h3 className="text-xl font-semibold text-gray-900 mb-3">Entrada Livre</h3>
                 <ol className="list-decimal list-inside space-y-2 ml-4 text-gray-700">
-                  <li>A participação é gratuita e aberta ao público em geral, incluindo alunos e alumni do IPMAIA. A game jam decorre principalmente em formato presencial, sendo permitido que apenas um membro da equipa participe online. A maioria dos elementos deve estar presente nas instalações do IPMaia.</li>
+                  <li>A game jam será no formato online/presencial e será dirigida através do servidor de Discord da game jam, onde todos os participantes devem estar.</li>
+                  <li>Local: IPMAIA, Av. Carlos de Oliveira Campos, 4475-690 Maia. Contacto: <a href="mailto:gamejam.at.ipmaia@gmail.com" className="text-blue-600 hover:text-blue-800 underline">gamejam.at.ipmaia@gmail.com</a>.</li>
+                  <li>Os lugares presenciais são limitados a cerca de 30 e atribuídos por ordem de inscrição.</li>
+                  <li>A organização não forma equipas. Quem ainda não tem equipa pode procurá-la no canal próprio do Discord e inscrever-se depois com a equipa formada.</li>
+                  <li>As inscrições fecham a 2 de janeiro de 2027 ou quando se esgotarem os lugares.</li>
+                </ol>
+              </div>
+
+              {/* Participação Presencial */}
+              <div>
+                <h3 className="text-xl font-semibold text-gray-900 mb-3">Participação Presencial</h3>
+                <ol className="list-decimal list-inside space-y-2 ml-4 text-gray-700">
+                  <li><strong>Check-in:</strong> Na sexta-feira, a partir das 16h. Cada participante recebe um crachá, que deve usar durante todo o evento.</li>
+                  <li><strong>Entradas e Saídas:</strong> É possível sair e voltar, mas cada entrada e saída é registada junto da organização.</li>
+                  <li><strong>Sala de Dormir:</strong> Existe uma sala reservada para dormir, separada das salas de trabalho, onde se mantém silêncio e as luzes apagadas.</li>
+                  <li><strong>Refeições:</strong> São oferecidos o jantar de sexta-feira e o almoço e jantar de sábado, a pedido no formulário de inscrição, além de snacks e café. As restantes refeições ficam a cargo de cada participante; existe bar na universidade e supermercados próximos.</li>
+                  <li><strong>Mentoria e Ofertas:</strong> A mentoria e as ofertas distribuídas ao longo da jam são exclusivas para participantes presenciais.</li>
+                  <li><strong>Pertences:</strong> Cada participante é responsável pelos seus pertences. A organização não se responsabiliza por perdas ou danos em equipamento pessoal.</li>
+                  <li><strong>O Que Trazer:</strong> Portátil e carregador, periféricos, saco-cama ou colchão, almofada, produtos de higiene e cartão de estudante ou documento de identificação.</li>
+                </ol>
+              </div>
+
+              {/* Participação Online */}
+              <div>
+                <h3 className="text-xl font-semibold text-gray-900 mb-3">Participação Online</h3>
+                <ol className="list-decimal list-inside space-y-2 ml-4 text-gray-700">
+                  <li>Os anúncios, a revelação do tema e as alterações de horário são publicados no Discord. A abertura e a entrega de prémios são transmitidas em direto.</li>
+                  <li>Dúvidas e problemas técnicos são colocados no canal de ajuda do Discord.</li>
+                  <li>As equipas online têm os mesmos prazos, regras e critérios de avaliação. Todas as horas indicadas são em hora de Portugal continental.</li>
                 </ol>
               </div>
 
@@ -358,7 +397,7 @@ export default function Page() {
                     <div className="w-6 h-6 bg-green-100 rounded-full flex items-center justify-center mb-1">
                       <span className="text-green-600 font-bold text-sm">💡</span>
                     </div>
-                    <strong className="text-gray-900 text-xs leading-tight">Criatividade/ÚSP</strong>
+                    <strong className="text-gray-900 text-xs leading-tight">Criatividade/USP</strong>
                     <span className="text-gray-600 text-xs">(0–20 pontos)</span>
                   </div>
                   <div className="bg-purple-50 flex flex-col items-center justify-center text-center p-2 min-h-[120px]">
@@ -384,6 +423,7 @@ export default function Page() {
                   </div>
                 </div>
               </div>
+              <p className="text-gray-700 font-semibold">A decisão do júri é final.</p>
             </div>
           </section>
 
@@ -568,7 +608,7 @@ export default function Page() {
             Pronto para Participar?
           </h3>
           <p className="text-gray-700 mb-6">
-            Inscreve-te agora e faz parte da WinterJam 2025!
+            Inscreve-te agora e faz parte da WinterJam 2027!
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
             {noActiveJam ? (
