@@ -125,7 +125,7 @@ export default function Page() {
                   </div>
                   <div className="flex-1">
                     <h1 className="text-xl md:text-3xl font-bold text-gray-900 leading-tight">
-                      Livro de Regras WinterJam 2027
+                      Livro de Regras {currentGameJam ? `- ${currentGameJam.name}` : ''}
                     </h1>
                     <p className="text-xs md:text-sm text-gray-600 mt-1">
                       Regras oficiais e diretrizes para participantes
@@ -608,7 +608,7 @@ export default function Page() {
             Pronto para Participar?
           </h3>
           <p className="text-gray-700 mb-6">
-            Inscreve-te agora e faz parte da WinterJam 2027!
+            Inscreve-te agora e faz parte da {currentGameJam ? currentGameJam.name : 'WinterJam'}!
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
             {noActiveJam ? (
