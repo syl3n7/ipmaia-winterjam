@@ -33,6 +33,14 @@ export default function GameJamArchivePage() {
           throw new Error('Game jam not found');
         }
         const jam = await jamResponse.json();
+        const now = new Date();
+        const start = jam.start_date ? new Date(jam.start_date) : null;
+        const end = jam.end_date ? new Date(jam.end_date) : start;
+
+        // archive = only finished jams
+        if (end && end > now) {
+          throw new Error('Game jam not finished');
+        }
         setJamData(jam);
         
         // Set banner if available
