@@ -23,6 +23,7 @@ const MainNavbar = () => {
   const [registrationOpen, setRegistrationOpen] = useState(false);
   const [registrationClosed, setRegistrationClosed] = useState(false);
   const [noActiveJam, setNoActiveJam] = useState(false);
+  const [buttonStatus, setButtonStatus] = useState('loading'); // 'loading' | 'ready' | 'failed'
 
   // Fetch game jams from backend API
   useEffect(() => {
@@ -75,36 +76,47 @@ const MainNavbar = () => {
 
   // Determine button state based on current game jam
   useEffect(() => {
-    const checkEventStatus = async () => {
-      try {
-        const { gameJamApi } = await import('../utils/api');
-        const currentJam = await gameJamApi.getCurrent();
-        if (currentJam && currentJam.is_active) {
-          const now = new Date();
-          const eventStart = new Date(currentJam.start_date);
-          const eventEnd = new Date(currentJam.end_date);
-          const regStart = currentJam.registration_start_date ? new Date(currentJam.registration_start_date) : null;
-          const regEnd = currentJam.registration_end_date ? new Date(currentJam.registration_end_date) : null;
+    let cancelled = false;
+    const wait = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
-          setHasEventStarted(now >= eventStart);
-          setHasEventEnded(now >= eventEnd);
-          setRegistrationOpen(!!regStart && now >= regStart);
-          setRegistrationClosed(!!regEnd && now > regEnd);
-          setNoActiveJam(false);
-        } else {
-          setNoActiveJam(true);
-          setHasEventStarted(false);
-          setHasEventEnded(false);
-          setRegistrationOpen(false);
-          setRegistrationClosed(false);
+    const checkEventStatus = async () => {
+      for (let attempt = 1; attempt <= 3; attempt++) {
+        try {
+          const { gameJamApi } = await import('../utils/api');
+          const currentJam = await gameJamApi.getCurrent();
+          if (cancelled) return;
+
+          if (currentJam && currentJam.is_active) {
+            const now = new Date();
+            const eventStart = new Date(currentJam.start_date);
+            const eventEnd = new Date(currentJam.end_date);
+            const regStart = currentJam.registration_start_date ? new Date(currentJam.registration_start_date) : null;
+            const regEnd = currentJam.registration_end_date ? new Date(currentJam.registration_end_date) : null;
+
+            setHasEventStarted(now >= eventStart);
+            setHasEventEnded(now >= eventEnd);
+            setRegistrationOpen(!!regStart && now >= regStart);
+            setRegistrationClosed(!!regEnd && now > regEnd);
+            setNoActiveJam(false);
+          } else {
+            setNoActiveJam(true);
+            setHasEventStarted(false);
+            setHasEventEnded(false);
+            setRegistrationOpen(false);
+            setRegistrationClosed(false);
+          }
+          setButtonStatus('ready');
+          return;
+        } catch (error) {
+          console.error(`Event status attempt ${attempt}/3 failed:`, error);
+          if (attempt < 3) await wait(1000 * attempt); // 1s, then 2s
         }
-      } catch (error) {
-        console.error('Error checking event status:', error);
-        setNoActiveJam(true);
       }
+      if (!cancelled) setButtonStatus('failed');
     };
 
     checkEventStatus();
+    return () => { cancelled = true; };
   }, []);
 
   // Don't render navbar on admin pages
@@ -196,7 +208,15 @@ const MainNavbar = () => {
           
           {/* Dynamic Button - Stands out on desktop and mobile */}
           <div className="mt-2 md:mt-0 md:ml-2">
-            {noActiveJam ? (
+            {buttonStatus === 'loading' ? (
+              <span className="block w-full md:inline-flex items-center justify-center gap-2 px-4 py-3 md:py-2 bg-orange-500/30 text-white/70 text-sm font-bold rounded-lg border border-orange-400/30 text-center animate-pulse">
+                A carregar...
+              </span>
+            ) : buttonStatus === 'failed' ? (
+              <span className="block w-full md:inline-flex items-center justify-center gap-2 px-4 py-3 md:py-2 bg-gray-500 text-white text-sm font-bold rounded-lg border border-gray-400 text-center cursor-not-allowed">
+                ⚠️ Indisponível
+              </span>
+            ) : noActiveJam ? (
               <Link
                 href={latestArchiveUrlFromHook}
                 className="block w-full md:inline-flex items-center justify-center gap-2 px-4 py-3 md:py-2 bg-gradient-to-r from-orange-500 to-orange-600 hover:from-orange-600 hover:to-orange-700 text-white text-sm font-bold rounded-lg transition-all duration-300 shadow-lg hover:shadow-xl hover:scale-105 border border-orange-400 text-center"

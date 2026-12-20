@@ -135,8 +135,8 @@ export default function Home() {
           
           const hasStarted = now >= eventStart;
           const hasEnded = now >= eventEnd;
-          const regIsOpen = regStart && now >= regStart;
-          const regIsClosed = regEnd && now > regEnd;
+          const regIsOpen = !!regStart && now >= regStart;
+          const regIsClosed = !!regEnd && now > regEnd;
           
           setNoActiveJam(false);
           setRegistrationOpen(regIsOpen);
