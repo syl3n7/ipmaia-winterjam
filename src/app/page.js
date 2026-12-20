@@ -163,15 +163,6 @@ export default function Home() {
           setHasEventEnded(false);
           setRegistrationOpen(false);
           setRegistrationClosed(false);
-
-          // Clear stale cached status
-          if (typeof window !== 'undefined') {
-            try {
-              localStorage.removeItem('eventStatus');
-            } catch (error) {
-              // Could not clear event status from localStorage
-            }
-          }
         }
         
         setCurrentTime(now);
