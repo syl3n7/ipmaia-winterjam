@@ -81,14 +81,15 @@ const MainNavbar = () => {
         const currentJam = await gameJamApi.getCurrent();
         if (currentJam && currentJam.is_active) {
           const now = new Date();
-          const startDate = new Date(currentJam.start_date);
-          const endDate = new Date(currentJam.end_date);
-          const registrationDeadline = new Date(currentJam.registration_deadline);
+          const eventStart = new Date(currentJam.start_date);
+          const eventEnd = new Date(currentJam.end_date);
+          const regStart = currentJam.registration_start_date ? new Date(currentJam.registration_start_date) : null;
+          const regEnd = currentJam.registration_end_date ? new Date(currentJam.registration_end_date) : null;
 
-          setHasEventStarted(now >= startDate);
-          setHasEventEnded(now > endDate);
-          setRegistrationOpen(now <= registrationDeadline);
-          setRegistrationClosed(now > registrationDeadline);
+          setHasEventStarted(now >= eventStart);
+          setHasEventEnded(now >= eventEnd);
+          setRegistrationOpen(!!regStart && now >= regStart);
+          setRegistrationClosed(!!regEnd && now > regEnd);
           setNoActiveJam(false);
         } else {
           setNoActiveJam(true);
