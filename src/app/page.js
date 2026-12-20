@@ -403,7 +403,7 @@ export default function Home() {
                         </div>
                       </div>
 
-                      {/* Day 2 - Middle day(s) */}
+{/* Day 2 - Middle day(s) DISABLED for now, but can be re-enabled if the jam spans multiple days 
                       {(() => {
                         const start = new Date(currentGameJam.start_date);
                         const end = new Date(currentGameJam.end_date);
@@ -430,6 +430,8 @@ export default function Home() {
                         }
                         return null;
                       })()}
+*/}
+  
 
                       {/* Day 3 - End */}
                       <div>
